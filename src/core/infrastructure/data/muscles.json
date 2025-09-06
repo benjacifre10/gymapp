@@ -1,0 +1,33 @@
+{
+  "muscleGroups": {
+    "alto": {
+      "name": "Tren Superior",
+      "muscles": {
+        "pecho": "Pecho",
+        "espalda": "Espalda",
+        "biceps": "Bíceps",
+        "triceps": "Tríceps",
+        "mano": "Manos",
+        "antebrazos": "Antebrazos",
+        "hombros": "Hombros"
+      }
+    },
+    "medio": {
+      "name": "Tren Medio",
+      "muscles": {
+        "abdominales": "Abdominales",
+        "espalda_baja": "Espalda Baja"
+      }
+    },
+    "bajo": {
+      "name": "Tren Inferior",
+      "muscles": {
+        "cuadriceps": "Cuádriceps",
+        "gemelos": "Gemelos",
+        "isquios": "Isquiotibiales",
+        "aductores": "Aductores",
+        "gluteos": "Glúteos"
+      }
+    }
+  }
+}
